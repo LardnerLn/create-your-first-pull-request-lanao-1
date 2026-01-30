@@ -1,0 +1,7 @@
+CMSC 100 EXPECTATIONS
+
+1. I expect to increase my understanding of the terminal in this course.
+2. After taking this course, I expect to use git and Github on every project that I am going to make.
+3. I expect to learn more about proper web formats and web designs.
+4. I also expect to be able make my own website after this class.
+5. Lastly, I am also expecting to learn more and deepen my understanding of the web.
